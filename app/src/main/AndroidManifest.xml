@@ -1,18 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Izin overlay & notifikasi -->
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-
-    <!-- Izin akses gambar/video untuk profil & wallpaper -->
     <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
     <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
     <uses-permission
         android:name="android.permission.READ_EXTERNAL_STORAGE"
         android:maxSdkVersion="32" />
 
-    <!-- Deklarasi query paket aplikasi & Shizuku (Android 11+ / API 30+) -->
     <queries>
         <intent>
             <action android:name="android.intent.action.MAIN" />
@@ -26,8 +22,7 @@
         android:icon="@drawable/ic_icon"
         android:roundIcon="@drawable/ic_icon"
         android:label="macOS Launcher"
-        android:supportsRtl="true"
-        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
 
         <activity
             android:name=".MainActivity"
@@ -35,7 +30,6 @@
             android:exported="true"
             android:launchMode="singleTask"
             android:resizeableActivity="true"
-            android:screenOrientation="landscape"
             android:stateNotNeeded="true">
 
             <intent-filter>
